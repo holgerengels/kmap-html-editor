@@ -50,7 +50,7 @@
     "@open-wc/testing": "next",
     "@typescript-eslint/eslint-plugin": "^4.29.2",
     "@typescript-eslint/parser": "^4.29.2",
-    "@web/dev-server": "^0.1.29",
+    "@web/dev-server": "^1.0.2",
     "@web/dev-server-storybook": "next",
     "@web/test-runner": "next",
     "concurrently": "^5.3.0",
